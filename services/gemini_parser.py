@@ -22,7 +22,7 @@ class CompiledStandings(BaseModel):
 class GeminiMatchParser:
     def __init__(self) -> None:
         self.client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-        self.model = "gemini-2.5-pro"
+        self.model = "gemini-1.5-flash"
         
 
     async def compile_results(
